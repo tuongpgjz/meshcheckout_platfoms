@@ -65,9 +65,9 @@ $paymentArgs = [
     /**
      * important, update this price in case cart updated after customer confirm payment
      */
+    'total'         => $orderTotal,
     'shipping_1' => '3.49',
     'tax_cart' => '2.10',
-    'discount_amount_cart' => '5.00',
     'discount_amount_cart' => '5.00',
     'products'      => [
         [
@@ -126,7 +126,7 @@ $paymentArgs = [
         'country'    => 'US',
         'zip'        => '48506',
     ],
-    'total'         => $orderTotal,
+    
     'store_url'     => (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on' ? 'https://' : 'http://') . ($_SERVER['HTTP_HOST'] ?? 'localhost'),
     'intent'        => 'capture',
     'paypal_order_id' => $paypalOrderId,

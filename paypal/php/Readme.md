@@ -128,6 +128,8 @@ $meshDataTxt  = $_POST['mesh_paypal_data'] ?? '';
 $mesh         = json_decode(rawurldecode($meshDataTxt), true);
 
 $paymentArgs = [
+  // Other importan params ...
+  
   // Build from your order; example below mirrors Woo fields
   'currency_code' => $currency,
   'return'        => 'https://example.com/checkout/return',
@@ -138,6 +140,7 @@ $paymentArgs = [
     [ 'name' => 'Blue T-Shirt', 'sku' => 'SKU-123', 'product_id' => 123, 'quantity' => 1, 'price' => '19.99' ],
     [ 'name' => 'Hat',          'sku' => 'SKU-456', 'product_id' => 456, 'quantity' => 1, 'price' => '14.99' ],
   ],
+  // more fields
 ];
 
 $confirm = $api->confirm([
